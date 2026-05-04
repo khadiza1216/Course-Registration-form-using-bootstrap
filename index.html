@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Registration Form</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f4f4f4; }
+    .form-sheet {
+      max-width: 1050px;
+      border: 2px solid #111;
+      margin: 30px auto;
+      padding: 0;
+    }
+    .top-line { font-weight: 600; }
+    .form-title {
+      font-weight: 800;
+      text-decoration: underline;
+      letter-spacing: .5px;
+    }
+    .section-title {
+      background: #434cc8;
+      color: white;
+      font-weight: 700;
+
+      border-top: 1px solid #111;
+      border-bottom: 1px solid #111;
+    }
+    .row-line { border-bottom: 1px solid #111; }
+    .num-col {
+      width: 70px;
+      border-right: 1px solid #111;
+      font-weight: 600;
+    }
+    .label-col {
+      border-right: 1px solid #111;
+      font-weight: 600;
+    }
+    .field-col { min-height: 44px; }
+    .form-control, .form-select {
+      border: 1px solid #111;
+      border-radius: 0;
+      height: 32px;
+      padding: 2px 8px;
+    }
+    .small-select { max-width: 150px; }
+    .tiny-select { max-width: 70px; display: inline-block; }
+    @media print {
+      body { background: white; }
+      .form-sheet { margin: 0; max-width: none; border: 2px solid #000; }
+      .no-print { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="form-sheet">
+    <div class="px-3 pt-2">
+      
+      <h2 class="text-center form-title my-2">COURSE REGISTRATION FORM</h2>
+    </div>
+
+    <div class="section-title">1. Registration Form</div>
+
+    <div class="row g-0 row-line align-items-center">
+      <div class="col-auto p-2 num-col">1.0</div>
+      <div class="col p-2 label-col">Have you got online reference number for enrolment with NIELIT/Accreditation/Extension Center</div>
+      <div class="col-md-4 p-2 field-col">
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="onlineRef" id="refNo"><label class="form-check-label" for="refNo">No</label></div>
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="onlineRef" id="refYes"><label class="form-check-label" for="refYes">Yes</label></div>
+      </div>
+    </div>
+
+    <div class="row g-0 row-line align-items-center">
+      <div class="col-auto p-2 num-col">1.1</div>
+      <div class="col p-2 label-col">Registration sought for</div>
+      <div class="col-md-4 p-2 field-col"><select class="form-select small-select"><option>O LEVEL</option><option>A LEVEL</option><option>B LEVEL</option></select></div>
+    </div>
+
+    <div class="row g-0 row-line align-items-center">
+      <div class="col-auto p-2 num-col">1.2</div>
+      <div class="col p-2 label-col">Applied As</div>
+      <div class="col-md-4 p-2 field-col">
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="appliedAs" id="direct"><label class="form-check-label" for="direct">Direct Candidate</label></div>
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="appliedAs" id="through"><label class="form-check-label" for="through">Through Institute</label></div>
+      </div>
+    </div>
+
+    <div class="row g-0 row-line align-items-center">
+      <div class="col-auto p-2 num-col">1.3</div>
+      <div class="col p-2 label-col">Exam Cycle</div>
+      <div class="col-md-4 p-2 field-col"><input class="form-control small-select" value="July, 2022"></div>
+    </div>
+
+    <div class="row g-0 row-line align-items-center">
+      <div class="col-auto p-2 num-col">1.4</div>
+      <div class="col p-2 label-col">Registration Fee Will Be Paid By?</div>
+      <div class="col-md-4 p-2 field-col"><input class="form-control" value="Candidate Direct to NIELIT"></div>
+    </div>
+
+    <div class="section-title">2. Applicant's Personal Details</div>
+
+    <div class="row g-0 row-line align-items-center">
+      <div class="col-auto p-2 num-col">2.1</div>
+      <div class="col p-2 label-col">Applicant's full name</div>
+      <div class="col-md-4 p-2 field-col">
+        <div class="input-group"><select class="form-select tiny-select"><option>--Select--</option><option>Mr.</option><option>Mrs.</option><option>Ms.</option></select><input class="form-control"></div>
+      </div>
+    </div>
+
+    <div class="row g-0 row-line align-items-center">
+      <div class="col-auto p-2 num-col">2.2</div>
+      <div class="col p-2 label-col">Care Of</div>
+      <div class="col-md-4 p-2 field-col">
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="careOf" id="parents"><label class="form-check-label" for="parents">Parents</label></div>
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="careOf" id="guardian"><label class="form-check-label" for="guardian">Guardian</label></div>
+      </div>
+    </div>
+
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">2.2.1</div><div class="col p-2 label-col">Father's Name</div><div class="col-md-4 p-2 field-col"><div class="input-group"><select class="form-select tiny-select"><option>Mr.</option></select><input class="form-control"></div></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">2.2.2</div><div class="col p-2 label-col">Mother's Name</div><div class="col-md-4 p-2 field-col"><div class="input-group"><select class="form-select tiny-select"><option>Mrs.</option></select><input class="form-control"></div></div></div>
+
+    <div class="row g-0 row-line align-items-center">
+      <div class="col-auto p-2 num-col">2.3</div>
+      <div class="col p-2 label-col">Gender</div>
+      <div class="col-md-4 p-2 field-col">
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="gender" id="male"><label class="form-check-label" for="male">Male</label></div>
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="gender" id="female"><label class="form-check-label" for="female">Female</label></div>
+        <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="gender" id="others"><label class="form-check-label" for="others">Others</label></div>
+      </div>
+    </div>
+
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">2.4</div><div class="col p-2 label-col">Date of Birth</div><div class="col-md-4 p-2 field-col"><input type="date" class="form-control small-select"></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">2.5</div><div class="col p-2 label-col">Marital Status</div><div class="col-md-4 p-2 field-col"><select class="form-select small-select"><option>--Select--</option><option>Single</option><option>Married</option></select></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">2.6</div><div class="col p-2 label-col">Category</div><div class="col-md-4 p-2 field-col"><select class="form-select small-select"><option>--Select--</option><option>General</option><option>OBC</option><option>SC</option><option>ST</option></select></div></div>
+
+    <div class="section-title">3. Contact Details</div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">3.1</div><div class="col p-2 label-col">Mobile Number</div><div class="col-md-4 p-2 field-col"><input class="form-control"></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">3.2</div><div class="col p-2 label-col">Email ID</div><div class="col-md-4 p-2 field-col"><input type="email" class="form-control"></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">3.3</div><div class="col p-2 label-col">Address Line 1</div><div class="col-md-4 p-2 field-col"><input class="form-control"></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">3.4</div><div class="col p-2 label-col">Address Line 2</div><div class="col-md-4 p-2 field-col"><input class="form-control"></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">3.5</div><div class="col p-2 label-col">City</div><div class="col-md-4 p-2 field-col"><input class="form-control"></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">3.6</div><div class="col p-2 label-col">State</div><div class="col-md-4 p-2 field-col"><select class="form-select"><option>--Select--</option><option>West Bengal</option><option>Assam</option><option>Bihar</option><option>Delhi</option></select></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">3.7</div><div class="col p-2 label-col">Pin Code</div><div class="col-md-4 p-2 field-col"><input class="form-control"></div></div>
+
+    <div class="section-title">4. Educational / Qualification Details</div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">4.1</div><div class="col p-2 label-col">Highest Educational Qualification</div><div class="col-md-4 p-2 field-col"><select class="form-select small-select"><option>--Select--</option><option>10th</option><option>12th</option><option>Graduate</option><option>Post Graduate</option></select></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">4.2</div><div class="col p-2 label-col">Year of Passing</div><div class="col-md-4 p-2 field-col"><input type="number" class="form-control small-select" min="1950" max="2099"></div></div>
+
+    <div class="section-title">5. Identification Details</div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">5.1</div><div class="col p-2 label-col">Aadhar Card Number</div><div class="col-md-4 p-2 field-col"><input class="form-control"></div></div>
+    <div class="row g-0 row-line align-items-center"><div class="col-auto p-2 num-col">5.2</div><div class="col p-2 label-col">Upload Photo</div><div class="col-md-4 p-2 field-col"><input type="file" class="form-control"></div></div>
+
+    <div class="text-center p-3 no-print">
+      <button type="submit" class="btn btn-secondary btn-sm">Submit</button>
+      <button type="button" class="btn btn-outline-secondary btn-sm">Back</button>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
